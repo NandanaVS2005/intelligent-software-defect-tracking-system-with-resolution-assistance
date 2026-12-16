@@ -3,23 +3,24 @@
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Testing](https://img.shields.io/badge/Testing-Pytest-green)
-![Project](https://img.shields.io/badge/Project-BTech%20Team%20Project-purple)
+![Project](https://img.shields.io/badge/Project-Infosys%20Internship-blue)
 ![Module](https://img.shields.io/badge/Contribution-M5%20Analytics%20%26%20Testing-orange)
 
 ## 1. Project Overview
 
-BugFlow is an Intelligent Software Defect Tracking System designed to help software development teams manage, monitor, analyse and resolve software defects efficiently.
+BugFlow – Intelligent Software Defect Tracking System with Resolution Assistance is a software engineering project undertaken as part of an Infosys internship.
 
-The project focuses on improving software quality through structured defect management, analytics, testing documentation and resolution assistance.
+The system is designed to help software development teams manage, monitor, analyse and resolve software defects efficiently.
 
-This repository documents my individual contributions to the collaborative BugFlow project, specifically the **M5 – Analytics and Testing module**.
+The project focuses on structured defect management, analytics, testing and resolution assistance to improve software quality and reliability.
 
-## 2. My Role and Responsibilities
+This project was undertaken as part of my **Infosys Internship**. This repository showcases my individual technical contributions to the collaborative project, specifically in **M5 – Analytics and Testing**.
+
+**Organization:** Infosys
+
+**Project Type:** Internship Project
 
 **Role:** M5 – Analytics and Testing
-
-My responsibilities included developing defect analytics functionality, preparing testing resources and documenting test execution results.
-
 ### Analytics Development
 
 - Developed defect metrics calculation functionality.
